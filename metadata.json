@@ -1,0 +1,6 @@
+{
+  "name": "시니어채움파트너스",
+  "description": "프리미엄 장기요양기관 전문 마케팅 및 컨설팅 파트너",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
