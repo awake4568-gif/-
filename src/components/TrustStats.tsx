@@ -71,7 +71,7 @@ export default function TrustStats() {
             숫자로 증명하는 압도적인 마케팅 성과
           </h2>
           <p className="text-gray-400 text-sm md:text-base mt-4 font-normal leading-relaxed">
-            시니어채움파트너스는 장기요양 시장에 대한 오랜 노하우와 데이터 분석을 바탕으로<br className="hidden sm:inline" />
+            라온시니어채움 파트너스는 장기요양 시장에 대한 오랜 노하우와 데이터 분석을 바탕으로<br className="hidden sm:inline" />
             단순 대행이 아닌 실제 센터장님들이 체감하는 확실한 원생 충원 및 신뢰도 마케팅 성과를 만들어 냅니다.
           </p>
         </div>

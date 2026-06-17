@@ -84,7 +84,7 @@ export default function IndustryUnderstanding() {
           </h2>
           <p className="text-gray-600 text-xs md:text-sm mt-3.5 leading-relaxed">
             장기요양기관 마케팅은 지자체 신고제, 불법 유인행위 규정, 공단 시설 평가지표 등 수많은 규제가 존재합니다.<br className="hidden sm:inline" />
-            시니어채움파트너스는 이러한 실질적 장벽을 합법적이고 영리하게 돌파하는 정통 전문 솔루션을 가동합니다.
+            라온시니어채움 파트너스는 이러한 실질적 장벽을 합법적이고 영리하게 돌파하는 정통 전문 솔루션을 가동합니다.
           </p>
         </div>
 
@@ -106,7 +106,7 @@ export default function IndustryUnderstanding() {
           <div className="flex items-center gap-3">
             <span className="flex w-2.5 h-2.5 rounded-full bg-[#1D75D8]"></span>
             <span className="text-xs md:text-sm font-semibold text-[#0A1F44]">
-              시니어채움파트너스는 합법적인 의료법 및 노인복지법 가이드라인을 철저히 준수합니다.
+              라온시니어채움 파트너스는 합법적인 의료법 및 노인복지법 가이드라인을 철저히 준수합니다.
             </span>
           </div>
           <span className="text-[11px] font-bold text-[#0F4FA8] bg-blue-50/50 px-3 py-1 rounded-md border border-blue-100">

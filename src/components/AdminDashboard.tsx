@@ -145,7 +145,7 @@ export default function AdminDashboard({ onBackToHome }: AdminDashboardProps) {
     const encodedUri = encodeURI(csvContent);
     const link = document.createElement("a");
     link.setAttribute("href", encodedUri);
-    link.setAttribute("download", `시니어채움파트너스_상담접수현황_${new Date().toISOString().split("T")[0]}.csv`);
+    link.setAttribute("download", `라온시니어채움파트너스_상담접수현황_${new Date().toISOString().split("T")[0]}.csv`);
     document.body.appendChild(link);
     link.click();
     document.body.removeChild(link);
@@ -177,7 +177,7 @@ export default function AdminDashboard({ onBackToHome }: AdminDashboardProps) {
               고객 관리 파트너 대시보드
             </h2>
             <p className="text-xs text-slate-300 mt-2 leading-relaxed">
-              본 시스템은 시니어채움파트너 전담 기술팀 및 원장 마케팅 담당자용 보안 CRM 공간입니다.
+              본 시스템은 라온시니어채움 파트너 전담 기술팀 및 원장 마케팅 담당자용 보안 CRM 공간입니다.
             </p>
           </div>
 
@@ -463,7 +463,7 @@ export default function AdminDashboard({ onBackToHome }: AdminDashboardProps) {
 
       {/* Admin CRM footer space */}
       <footer className="bg-white border-t border-[#E5ECF5] py-6 text-center text-xs text-gray-400">
-        <p>© 2026 (SENIOR CHAEUM PARTNERS) CRM. Powered securely via sandboxed local DB.</p>
+        <p>© 2026 (RAON SENIOR CHAEUM PARTNERS) CRM. Powered securely via sandboxed local DB.</p>
       </footer>
 
     </div>

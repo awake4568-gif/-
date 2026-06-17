@@ -116,7 +116,7 @@ export default function ConsultationForm() {
                   문의가 접수되었습니다
                 </h3>
                 <p className="text-gray-500 text-sm leading-relaxed max-w-sm">
-                  정상적으로 예약 처리가 종료되었습니다. 시니어채움파트너 전담 기술팀이 연락처를 확인하여 유선 연락드리겠습니다.
+                  정상적으로 예약 처리가 종료되었습니다. 라온시니어채움 파트너 전담 기술팀이 연락처를 확인하여 유선 연락드리겠습니다.
                 </p>
                 <div className="flex items-center gap-1.5 mt-8 border border-blue-100 bg-blue-50/50 text-[#0F4FA8] text-xs font-semibold px-4 py-2 rounded-xl">
                   <span>접수 일자: 2026-05-25 (현지 표준 처리)</span>

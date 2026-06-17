@@ -11,7 +11,9 @@ import {
   MapPin,
   CheckCircle2,
   Calendar,
-  AlertCircle
+  AlertCircle,
+  Menu,
+  X
 } from "lucide-react";
 
 import Logo from "./components/Logo";
@@ -27,6 +29,7 @@ import AdminDashboard from "./components/AdminDashboard";
 
 export default function App() {
   const [activeTab, setActiveTab] = useState<"home" | "admin">("home");
+  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
   // Hash route listener to allow bookmarking /#admin directly
   useEffect(() => {
@@ -78,7 +81,7 @@ export default function App() {
             <a href="#why-different" className="text-lg font-semibold text-gray-600 hover:text-[#0F4FA8] transition-colors">
               차별성
             </a>
-            <a href="#core-services" className="text-lg font-semibold text-gray-600 hover:text-[#0F4FA8] transition-colors">
+            <a href="#core-services" className="text-[#0F4FA8] font-bold text-lg hover:text-[#0F4FA8] transition-colors">
               핵심 서비스
             </a>
             <a href="#case-studies" className="text-lg font-semibold text-gray-600 hover:text-[#0F4FA8] transition-colors">
@@ -110,9 +113,78 @@ export default function App() {
               <span>무료 진단 리포트 신청하기</span>
               <ArrowRight className="w-3 h-3" />
             </a>
+
+            {/* Mobile Hamburger Menu Toggle Button */}
+            <button
+              onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
+              className="lg:hidden p-2 text-gray-600 hover:text-[#0F4FA8] hover:bg-gray-100 rounded-xl transition-all"
+              aria-label="메뉴 토글"
+            >
+              {mobileMenuOpen ? (
+                <X className="w-6 h-6 animate-pulse" />
+              ) : (
+                <Menu className="w-6 h-6" />
+              )}
+            </button>
           </div>
 
         </div>
+
+        {/* Elegant Mobile Navigation Panel */}
+        {mobileMenuOpen && (
+          <div className="lg:hidden border-t border-[#E5ECF5] bg-white divide-y divide-[#E5ECF5] shadow-lg animate-fadeIn">
+            <div className="px-6 py-4 flex flex-col gap-4">
+              <a
+                href="#why-different"
+                onClick={() => setMobileMenuOpen(false)}
+                className="text-base font-semibold text-gray-600 hover:text-[#0F4FA8] transition-colors py-1"
+              >
+                차별성
+              </a>
+              <a
+                href="#core-services"
+                onClick={() => setMobileMenuOpen(false)}
+                className="text-[#0F4FA8] font-bold text-base hover:text-[#0F4FA8] transition-colors py-1"
+              >
+                핵심 서비스
+              </a>
+              <a
+                href="#case-studies"
+                onClick={() => setMobileMenuOpen(false)}
+                className="text-base font-semibold text-gray-600 hover:text-[#0F4FA8] transition-colors py-1"
+              >
+                성공 사례
+              </a>
+              <a
+                href="#industry-fit"
+                onClick={() => setMobileMenuOpen(false)}
+                className="text-base font-semibold text-gray-600 hover:text-[#0F4FA8] transition-colors py-1"
+              >
+                요양업 이해도
+              </a>
+            </div>
+            <div className="px-6 py-4 flex flex-col gap-3">
+              <a
+                href="https://pf.kakao.com"
+                target="_blank"
+                referrerPolicy="no-referrer"
+                onClick={() => setMobileMenuOpen(false)}
+                className="flex items-center justify-center gap-1.5 px-4 py-3 bg-[#F7EB1E]/15 hover:bg-[#F7EB1E]/25 text-[#3C1E1E] text-sm font-bold rounded-xl border border-[#F7EB1E]/20 transition-all"
+              >
+                <MessageSquare className="w-3.5 h-3.5 text-[#3C1E1E]" />
+                <span>카카오 비대면 상담</span>
+              </a>
+              <a
+                href="#consultation"
+                onClick={() => setMobileMenuOpen(false)}
+                className="flex items-center justify-center gap-1.5 px-5 py-3 bg-gradient-to-r from-[#0F4FA8] to-[#1D75D8] text-white hover:from-[#0A1F44] hover:to-[#0F4FA8] text-sm font-bold rounded-xl transition-all"
+              >
+                <span>무료 진단 리포트 신청하기</span>
+                <ArrowRight className="w-3 h-3" />
+              </a>
+            </div>
+          </div>
+        )}
       </nav>
 
       {/* 🌟 SECTION 1 — HERO SECTION */}
@@ -134,7 +206,7 @@ export default function App() {
             {/* Bold Typography theme headline */}
             <h1 className="text-4xl md:text-5xl lg:text-[52px] font-black leading-[1.1] tracking-tight text-[#0A1F44]">
               센터 운영의 빈틈,<br/>
-              <span className="text-[#0F4FA8]">시니어채움</span>이<br/>
+              <span className="text-[#0F4FA8]">라온시니어채움</span>이<br/>
               함께 채웁니다.
             </h1>
 
@@ -333,7 +405,7 @@ export default function App() {
 
         {/* Bottom standard copyright line */}
         <div className="max-w-7xl mx-auto pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
-          <p>© 2026 시니어채움파트너스 (SENIOR CHAEUM PARTNERS) All rights reserved.</p>
+          <p>© 2026 라온시니어채움 파트너스 (RAON SENIOR CHAEUM PARTNERS) All rights reserved.</p>
           <div className="flex gap-4">
             <a href="#" className="hover:text-white transition-colors">이용약관</a>
             <span>|</span>

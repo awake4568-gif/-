@@ -148,7 +148,7 @@ export default function CaseStudies() {
             채움과 함께 성장한 실제 성공 사례
           </h2>
           <p className="text-gray-600 text-sm md:text-base mt-4 font-normal leading-relaxed max-w-2xl">
-            단순히 조회수가 늘어난 것에 가치를 두지 않습니다. <strong className="text-[#0F4FA8] font-bold">오직 실제 보호자의 입소 문의 증가, 비어 있던 대기순번 점입</strong>이 시니어채움파트너스의 명확한 성과 기준입니다.
+            단순히 조회수가 늘어난 것에 가치를 두지 않습니다. <strong className="text-[#0F4FA8] font-bold">오직 실제 보호자의 입소 문의 증가, 비어 있던 대기순번 점입</strong>이 라온시니어채움 파트너스의 명확한 성과 기준입니다.
           </p>
         </div>
 

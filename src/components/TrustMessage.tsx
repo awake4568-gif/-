@@ -48,7 +48,7 @@ export default function TrustMessage() {
         {/* Sub-description with warm but authoritative tone */}
         <p className="text-blue-100/80 text-sm md:text-base leading-relaxed max-w-2xl mx-auto font-light mb-12">
           대다수의 일반 마케팅 업체는 키워드 복사나 매뉴얼 매칭으로 끝납니다. 
-          시니어채움파트너스는 수년간 장기요양 시설을 직접 현안하며 체감한
+          라온시니어채움 파트너스는 수년간 장기요양 시설을 직접 현안하며 체감한
           공단 평가 지침, 어르신 요양 환경, 수급자 보호자 자녀 분들의 간절한 심경을 깊이 이해하고 있습니다.
         </p>
 

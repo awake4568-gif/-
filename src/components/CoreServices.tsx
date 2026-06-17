@@ -8,16 +8,17 @@ interface ServiceProps {
   desc: string;
   bullets: string[];
   icon: React.ReactNode;
+  imageUrl: string;
 }
 
-function ServiceCard({ num, title, desc, bullets, icon }: ServiceProps) {
+function ServiceCard({ num, title, desc, bullets, icon, imageUrl }: ServiceProps) {
   return (
     <div className="bg-white border border-[#E5ECF5] rounded-3xl p-8 relative shadow-sm hover:shadow-xl hover:border-blue-400/40 transition-all duration-300 flex flex-col justify-between group overflow-hidden">
       {/* Decorative colored glow on hover */}
       <div className="absolute top-0 left-0 w-2 h-0 bg-[#1D75D8] group-hover:h-full transition-all duration-300"></div>
 
       <div>
-        <div className="flex items-center justify-between mb-8">
+        <div className="flex items-center justify-between mb-6">
           {/* Service number code */}
           <span className="text-xs font-bold font-mono text-[#1D75D8] bg-blue-50/50 px-3 py-1 rounded-full border border-blue-100/30">
             {num}
@@ -29,14 +30,26 @@ function ServiceCard({ num, title, desc, bullets, icon }: ServiceProps) {
         </div>
 
         {/* Title */}
-        <h3 className="text-xl font-black text-[#0A1F44] tracking-tight mb-3">
+        <h3 className="text-xl font-black text-[#0A1F44] tracking-tight mb-2.5">
           {title}
         </h3>
 
         {/* Description */}
-        <p className="text-gray-600 text-sm leading-relaxed mb-6">
+        <p className="text-gray-600 text-sm leading-relaxed mb-5">
           {desc}
         </p>
+
+        {/* Uniform Aspect-Ratio Sample Image */}
+        <div className="relative aspect-[16/10] w-full rounded-2xl overflow-hidden mb-6 border border-[#E5ECF5] bg-gray-50">
+          <img
+            src={imageUrl}
+            alt={title}
+            className="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-500"
+            referrerPolicy="no-referrer"
+          />
+          {/* Subtle elegant hover overlay */}
+          <div className="absolute inset-0 bg-gradient-to-t from-black/20 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none"></div>
+        </div>
       </div>
 
       {/* Bullet Items */}
@@ -66,6 +79,7 @@ export default function CoreServices() {
         "보호자의 감정적 장벽을 허무는 휴머니즘 소통",
       ],
       icon: <BookOpen className="w-6 h-6" />,
+      imageUrl: "/src/assets/images/service_blog_naver_1779707864363.png",
     },
     {
       num: "SERVICE 02",
@@ -77,6 +91,7 @@ export default function CoreServices() {
         "시설의 투명한 청결 상태와 프리미엄 급 내부 촬영",
       ],
       icon: <Camera className="w-6 h-6" />,
+      imageUrl: "/src/assets/images/service_film_real_1779707885100.png",
     },
     {
       num: "SERVICE 03",
@@ -88,6 +103,7 @@ export default function CoreServices() {
         "가시성 높은 가독형 시니어 친화적 타이포그래피 탑재",
       ],
       icon: <Globe className="w-6 h-6" />,
+      imageUrl: "/src/assets/images/service_website_1779682694095.png",
     },
     {
       num: "SERVICE 04",
@@ -99,6 +115,7 @@ export default function CoreServices() {
         "카카오 채널 연결 최적화 및 24시간 간이 응대 시나리오",
       ],
       icon: <PhoneCall className="w-6 h-6" />,
+      imageUrl: "/src/assets/images/service_inquiry_conv_1779682715292.png",
     },
     {
       num: "SERVICE 05",
@@ -110,11 +127,12 @@ export default function CoreServices() {
         "온라인 인프라 총괄 진단 및 개선 레포트 제공",
       ],
       icon: <Award className="w-6 h-6" />,
+      imageUrl: "/src/assets/images/service_branding_consult_1779682740641.png",
     },
   ];
 
   return (
-    <section className="py-24 bg-white relative">
+    <section id="core-services" className="py-24 bg-white relative">
       <div className="max-w-7xl mx-auto px-6 relative z-10">
         
         {/* Header Title with Subtitle */}
@@ -141,6 +159,7 @@ export default function CoreServices() {
               desc={svc.desc}
               bullets={svc.bullets}
               icon={svc.icon}
+              imageUrl={svc.imageUrl}
             />
           ))}
 
@@ -158,7 +177,7 @@ export default function CoreServices() {
                 현재 운영 중이신 장기요양기관의 마케팅 경쟁력을 알고 계신가요?
               </h3>
               <p className="text-blue-100 text-sm leading-relaxed font-light mb-6">
-                현재 장기요양 기관들이 겪는 블로그 운영 지수 저하, 가독성 나쁜 구형 웹사이트, 지도 검색 부재를 시니어채움파트너스가 분석해 드립니다.
+                현재 장기요양 기관들이 겪는 블로그 운영 지수 저하, 가독성 나쁜 구형 웹사이트, 지도 검색 부재를 라온시니어채움 파트너스가 분석해 드립니다.
               </p>
             </div>
 

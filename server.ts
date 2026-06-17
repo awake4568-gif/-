@@ -152,6 +152,24 @@ async function startServer() {
     }
   });
 
+  // Serve input_file_*.png directly from the workspace root directory
+  app.get("/input_file_:num.png", (req, res) => {
+    try {
+      const num = req.params.num;
+      const filePath = path.join(process.cwd(), `input_file_${num}.png`);
+      if (fs.existsSync(filePath)) {
+        res.sendFile(filePath);
+      } else {
+        res.status(404).send("File not found");
+      }
+    } catch (error) {
+      res.status(500).send("Error serving file");
+    }
+  });
+
+  // Serve /src/assets/images statically for dynamic local image paths
+  app.use("/src/assets/images", express.static(path.join(process.cwd(), "src/assets/images")));
+
   // Serve static files / Vite middleware
   if (process.env.NODE_ENV !== "production") {
     const vite = await createViteServer({

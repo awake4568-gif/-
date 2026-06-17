@@ -104,14 +104,14 @@ export default function Logo({
           }`}
           style={{ fontFamily: "'Inter', sans-serif" }}
         >
-          시니어 <span className="text-[#1D75D8]">채움파트너스</span>
+          라온시니어채움 <span className="text-[#1D75D8]">파트너스</span>
         </h1>
 
         {/* Divider Deco Lines */}
         <div className="flex items-center gap-2 my-2 w-full max-w-xs justify-center opacity-80">
           <span className={`h-[1px] w-8 ${textColor === "light" ? "bg-white/30" : "bg-[#0F4FA8]/30"}`}></span>
           <span className={`text-[10px] uppercase tracking-[0.2em] font-medium ${textColor === "light" ? "text-white/75" : "text-[#0F4FA8]"}`}>
-            Senior Chaeum Partners
+            Raon Senior Chaeum Partners
           </span>
           <span className={`h-[1px] w-8 ${textColor === "light" ? "bg-white/30" : "bg-[#0F4FA8]/30"}`}></span>
         </div>
@@ -135,7 +135,7 @@ export default function Logo({
               textColor === "light" ? "text-white" : "text-[#0A1F44]"
             }`}
           >
-            시니어 <span className="text-[#1D75D8]">채움파트너스</span>
+            라온시니어채움 <span className="text-[#1D75D8]">파트너스</span>
           </span>
         </div>
         <span
@@ -143,7 +143,7 @@ export default function Logo({
             textColor === "light" ? "text-blue-200" : "text-[#0F4FA8]"
           }`}
         >
-          Senior Chaeum Partners
+          Raon Senior Chaeum Partners
         </span>
       </div>
     </div>
