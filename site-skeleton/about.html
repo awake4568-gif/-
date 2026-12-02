@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>[소개] — [브랜드명]</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="subpage.css">
+</head>
+<body>
+<header class="site-header is-sub">
+  <div class="header-in">
+    <a href="index.html" class="logo-slot" aria-label="[브랜드명] 홈"></a>
+    <nav class="site-nav" aria-label="주 메뉴">
+      <a href="work.html">[작업]</a>
+      <a href="about.html" aria-current="page">[소개]</a>
+      <a href="process.html">[과정]</a>
+      <a href="#" class="btn-pill-dark">[상담 버튼]</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <!-- ① 큰 제목: 두 줄이 아래에서 차례로 올라옴. 1줄째 단어가 2.2초마다 바뀜 -->
+  <section class="st-hero">
+    <p class="eyebrow">( [라벨] )</p>
+    <h1 class="st-h1">
+      <span class="ln"><span>[우리는] <span class="rot" aria-hidden="true"><i>[단어1]</i><i>[단어2]</i><i>[단어3]</i><i>[단어4]</i></span></span></span>
+      <span class="ln"><span>[제목 2줄째]</span></span>
+    </h1>
+    <p class="st-sub">[한 줄 슬로건]</p>
+  </section>
+</main>
+
+<!-- ② 사진 띠 2줄: 화면 가로 꽉 참, 서로 반대 방향으로 흐름(60초/70초). 3번째마다 작은 세로 사진 -->
+<div class="st-reel" aria-hidden="true"><div class="st-reel-track">
+  <!-- 한 줄에 8장 + 같은 8장을 한 번 더(끊김 없는 반복용). 사진 넣을 때 두 번째 묶음도 같은 사진으로 -->
+  <figure><span class="ph2"></span></figure><figure><span class="ph2"></span></figure><figure><span class="ph2"></span></figure><figure><span class="ph2"></span></figure><figure><span class="ph2"></span></figure><figure><span class="ph2"></span></figure><figure><span class="ph2"></span></figure><figure><span class="ph2"></span></figure>
+  <figure><span class="ph2"></span></figure><figure><span class="ph2"></span></figure><figure><span class="ph2"></span></figure><figure><span class="ph2"></span></figure><figure><span class="ph2"></span></figure><figure><span class="ph2"></span></figure><figure><span class="ph2"></span></figure><figure><span class="ph2"></span></figure>
+</div></div>
+<div class="st-reel r2" aria-hidden="true"><div class="st-reel-track">
+  <figure><span class="ph2"></span></figure><figure><span class="ph2"></span></figure><figure><span class="ph2"></span></figure><figure><span class="ph2"></span></figure><figure><span class="ph2"></span></figure><figure><span class="ph2"></span></figure><figure><span class="ph2"></span></figure><figure><span class="ph2"></span></figure>
+  <figure><span class="ph2"></span></figure><figure><span class="ph2"></span></figure><figure><span class="ph2"></span></figure><figure><span class="ph2"></span></figure><figure><span class="ph2"></span></figure><figure><span class="ph2"></span></figure><figure><span class="ph2"></span></figure><figure><span class="ph2"></span></figure>
+</div></div>
+
+<main class="wrap">
+  <!-- ③ 소개 문장: 큰 글자, 스크롤하면 단어가 연한 회색 → 검정으로 차례로 진해짐 -->
+  <section class="st-intro"><p>[소개 문장 2~3문장. 누가 머물고 무엇을 보여 줄지 먼저 정한 뒤 소재를 고른다는 식의 설명이 들어갑니다.]</p></section>
+
+  <!-- ④ 분야 목록 + 사진: PC는 왼쪽 목록(올리면 펼쳐짐) / 오른쪽 사진 고정, 모바일은 가로 스와이프 카드 -->
+  <section class="st-what">
+    <div>
+      <h2>( [분야 라벨] )</h2>
+      <ul class="cats">
+        <li tabindex="0"><b>[분야1]</b><span class="nm">[프로젝트 · 프로젝트 · 프로젝트]</span></li>
+        <li tabindex="0"><b>[분야2]</b><span class="nm">[프로젝트 · 프로젝트 · 프로젝트]</span></li>
+        <li tabindex="0"><b>[분야3]</b><span class="nm">[프로젝트 · 프로젝트]</span></li>
+        <li tabindex="0"><b>[분야4]</b><span class="nm">[프로젝트 · 프로젝트]</span></li>
+        <li tabindex="0"><b>[분야5]</b><span class="nm">[프로젝트 · 프로젝트]</span></li>
+        <li tabindex="0"><b>[분야6]</b><span class="nm">[프로젝트 · 프로젝트]</span></li>
+      </ul>
+      <div class="cat-cards">
+        <a class="cat-card" href="work.html"><figure><span class="ph2"></span></figure><b>[분야1]</b><span>[프로젝트 · 프로젝트]</span></a>
+        <a class="cat-card" href="work.html"><figure><span class="ph2"></span></figure><b>[분야2]</b><span>[프로젝트 · 프로젝트]</span></a>
+        <a class="cat-card" href="work.html"><figure><span class="ph2"></span></figure><b>[분야3]</b><span>[프로젝트 · 프로젝트]</span></a>
+      </div>
+    </div>
+    <div class="cat-ph">
+      <span class="sl"></span><span class="sl"></span><span class="sl"></span><span class="sl"></span><span class="sl"></span><span class="sl"></span>
+    </div>
+  </section>
+
+  <!-- ⑤ 일하는 방식 3단 -->
+  <section class="st-how">
+    <div><em>01</em><b>[단계1]</b><p>[한 줄 설명]</p></div>
+    <div><em>02</em><b>[단계2]</b><p>[한 줄 설명]</p></div>
+    <div><em>03</em><b>[단계3]</b><p>[한 줄 설명]</p></div>
+  </section>
+  <p class="st-how-more"><a href="process.html">[자세한 과정 보기] →</a></p>
+
+  <!-- ⑥ 사람 소개: 왼쪽 세로 인물 사진(폭 최대 440px, 비율 약 5:7) / 오른쪽 글 -->
+  <section class="st-ppl rv2">
+    <figure><span class="ph2"></span></figure>
+    <div>
+      <p class="tag">( [라벨] )</p>
+      <h2>[인사 문구 1줄]<br>[2줄]<br>[3줄]</h2>
+      <p>[보충 설명 2줄]</p>
+      <p class="nm2">[이름 · 이름 — 직함]</p>
+    </div>
+  </section>
+
+  <!-- ⑦ 협력 사례: 검정 카드 -->
+  <section class="st-dozo rv2">
+    <div class="st-ph"></div>
+    <div>
+      <p class="tag">( [협력 사례 라벨] )</p>
+      <h2>[제목 1줄]<br>[2줄]</h2>
+      <p>[설명 2~3문장]</p>
+      <div class="st-stores"><span>[지점1]</span><span>[지점2]</span><span>[지점3]</span><span>[지점4]</span></div>
+    </div>
+  </section>
+
+  <!-- ⑧ 마무리 상담 -->
+  <section class="st-cta rv2">
+    <h2>[유도 문구 1줄]<br>[2줄]</h2>
+    <a class="btn" href="#">[상담 버튼]</a>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-in">
+    <div class="footer-a"><span class="logo-slot"></span><p>[회사명 · 대표자]<br>[사업장 주소]</p></div>
+    <div class="footer-b"><a href="#">[전화번호]</a><a href="#">[이메일]</a></div>
+    <div class="footer-b"><a href="work.html">[작업]</a><a href="about.html">[소개]</a><a href="process.html">[과정]</a></div>
+    <div class="footer-b"><a href="#">[SNS 1]</a><a href="#">[SNS 2]</a><a href="#">[SNS 3]</a></div>
+  </div>
+</footer>
+<script src="menu.js"></script>
+<script src="subpage.js"></script>
+</body>
+</html>

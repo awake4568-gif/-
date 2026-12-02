@@ -87,6 +87,7 @@ a:hover { opacity: .62; }
   min-height: 44px; display: inline-flex; align-items: center;
 }
 .mnav-btn { display: none; }
+.site-header.mopen { backdrop-filter: none !important; -webkit-backdrop-filter: none !important; background: #fff !important; }
 
 /* 히어로 하단 문구 + 컨트롤 */
 .hero-bottom { position: absolute; left: 0; right: 0; bottom: 0; z-index: 2; color: #fff; }

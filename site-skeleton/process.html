@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>[진행 과정] — [브랜드명]</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="subpage.css">
+</head>
+<body>
+<header class="site-header is-sub">
+  <div class="header-in">
+    <a href="index.html" class="logo-slot" aria-label="[브랜드명] 홈"></a>
+    <nav class="site-nav" aria-label="주 메뉴">
+      <a href="work.html">[작업]</a>
+      <a href="about.html">[소개]</a>
+      <a href="process.html" aria-current="page">[과정]</a>
+      <a href="#" class="btn-pill-dark">[상담 버튼]</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ① 제목 + 안내 문장 (2단: 왼쪽 큰 제목, 오른쪽 17px 설명) -->
+<section class="pr-intro">
+  <div>
+    <p class="eyebrow up">( [라벨] )</p>
+    <h1 class="pr-title up d1">[제목 1줄째]<br>[제목 2줄째]</h1>
+  </div>
+  <p class="pr-lead up d3">[설명 2문장. 단계마다 고객 손에 남는 자료가 있다는 식의 안내]</p>
+</section>
+
+<!-- ② 단계 카드: 7장. PC 3열 / 태블릿(≤900px) 2열 / 모바일(≤560px) 가로 스와이프 -->
+<section class="pr-steps" aria-label="단계">
+  <div class="pr-head">
+    <h2>[소제목 1줄]<br>[2줄]</h2>
+    <p>[계약·순서 안내 한 문장]</p>
+    <a href="#">[실제 자료 보기] →</a>
+  </div>
+  <ol class="pr-list">
+    <li><span class="pr-no">01</span><div class="pr-row"><h3>[단계명]</h3><span class="pill">[소요시간]</span></div><p>[단계 설명 2문장]</p></li>
+    <li><span class="pr-no">02</span><div class="pr-row"><h3>[단계명]</h3><span class="pill">[받는 자료]</span></div><p>[단계 설명 2문장]</p></li>
+    <li><span class="pr-no">03</span><div class="pr-row"><h3>[단계명]</h3><span class="pill">[받는 자료]</span></div><p>[단계 설명 2문장]</p></li>
+    <li><span class="pr-no">04</span><div class="pr-row"><h3>[단계명]</h3><span class="pill">[받는 자료]</span></div><p>[단계 설명 2문장]</p></li>
+    <li><span class="pr-no">05</span><div class="pr-row"><h3>[단계명]</h3><span class="pill">[받는 자료]</span></div><p>[단계 설명 2문장]</p></li>
+    <li><span class="pr-no">06</span><div class="pr-row"><h3>[단계명]</h3><span class="pill">[받는 자료]</span></div><p>[단계 설명 2문장]</p></li>
+    <li><span class="pr-no">07</span><div class="pr-row"><h3>[단계명]</h3><span class="pill">[받는 자료]</span></div><p>[단계 설명 2문장]</p></li>
+  </ol>
+  <p class="swipe-hint">[옆으로 넘겨 보세요] →</p>
+</section>
+
+<!-- ③ 상담 박스: 검정 둥근 상자(모서리 28px) -->
+<section class="pr-cta-wrap" aria-label="상담 신청">
+  <div class="pr-cta">
+    <div>
+      <h2>[유도 문구 1줄]<br>[2줄]</h2>
+      <p>[연락 시 남길 정보 안내]</p>
+    </div>
+    <div style="display:flex;flex-wrap:wrap;gap:10px">
+      <a class="btn-lg fill" href="#">[상담 버튼]</a>
+      <a class="btn-lg line" href="#">[전화번호]</a>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap footer-in">
+    <div class="footer-a"><span class="logo-slot"></span><p>[회사명 · 대표자]<br>[사업장 주소]</p></div>
+    <div class="footer-b"><a href="#">[전화번호]</a><a href="#">[이메일]</a></div>
+    <div class="footer-b"><a href="work.html">[작업]</a><a href="about.html">[소개]</a><a href="process.html">[과정]</a></div>
+    <div class="footer-b"><a href="#">[SNS 1]</a><a href="#">[SNS 2]</a><a href="#">[SNS 3]</a></div>
+  </div>
+</footer>
+<script src="menu.js"></script>
+</body>
+</html>
