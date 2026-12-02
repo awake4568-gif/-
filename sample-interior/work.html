@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>전체 작업 — 온결 스튜디오</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="subpage.css">
+<link rel="stylesheet" href="sample.css">
+</head>
+<body>
+<header class="site-header is-sub">
+  <div class="header-in">
+    <a href="index.html" class="logo-slot" aria-label="온결 스튜디오 홈">온결</a>
+    <nav class="site-nav" aria-label="주 메뉴">
+      <a href="work.html" aria-current="page">작업</a>
+      <a href="about.html">소개</a>
+      <a href="process.html">진행과정</a>
+      <a href="#" class="btn-pill-dark">무료 상담 신청</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap page">
+  <p class="eyebrow">( 작업 )</p>
+  <h1 class="big">전체 작업</h1>
+
+  <!-- 거르기 줄: 위에 검정 1px 선, 왼쪽 탭(알약), 오른쪽 작은 안내 -->
+  <div class="bar">
+    <div class="tabs" role="group" aria-label="프로젝트 거르기">
+      <button type="button" data-f="all" aria-pressed="true">전체</button>
+      <button type="button" data-f="a" aria-pressed="false">주거</button>
+      <button type="button" data-f="b" aria-pressed="false">상업</button>
+    </div>
+    <span class="muted">주거 → 상업</span>
+  </div>
+
+  <!-- 카드 12개. 처음 8개만 보이고 '더 보기'를 누를 때마다 4개씩 추가 (data-first / data-step 로 조절) -->
+  <div class="grid">
+    <a class="card" data-k="a" href="project.html"><div class="card-img"><span class="ph2"></span></div><div class="cap"><b>성수 리버뷰</b><span>아파트 · 32평</span></div></a>
+    <a class="card" data-k="a" href="project.html"><div class="card-img"><span class="ph2"></span></div><div class="cap"><b>판교 숲마을</b><span>아파트 · 28평</span></div></a>
+    <a class="card" data-k="a" href="project.html"><div class="card-img"><span class="ph2"></span></div><div class="cap"><b>마포 한강맨션</b><span>아파트 · 41평</span></div></a>
+    <a class="card" data-k="a" href="project.html"><div class="card-img"><span class="ph2"></span></div><div class="cap"><b>연희동 단독주택</b><span>주택 · 36평</span></div></a>
+    <a class="card" data-k="a" href="project.html"><div class="card-img"><span class="ph2"></span></div><div class="cap"><b>서촌 한옥 리모델링</b><span>주택 · 24평</span></div></a>
+    <a class="card" data-k="a" href="project.html"><div class="card-img"><span class="ph2"></span></div><div class="cap"><b>분당 하늘채</b><span>아파트 · 33평</span></div></a>
+    <a class="card" data-k="b" href="project.html"><div class="card-img"><span class="ph2"></span></div><div class="cap"><b>카페 모랑</b><span>카페 · 18평</span></div></a>
+    <a class="card" data-k="b" href="project.html"><div class="card-img"><span class="ph2"></span></div><div class="cap"><b>라운드 오피스</b><span>오피스 · 60평</span></div></a>
+    <a class="card" data-k="b" href="project.html"><div class="card-img"><span class="ph2"></span></div><div class="cap"><b>필라테스 결</b><span>운동 · 25평</span></div></a>
+    <a class="card" data-k="b" href="project.html"><div class="card-img"><span class="ph2"></span></div><div class="cap"><b>로스터리 담</b><span>카페 · 22평</span></div></a>
+    <a class="card" data-k="b" href="project.html"><div class="card-img"><span class="ph2"></span></div><div class="cap"><b>아뜰리에 쇼룸</b><span>쇼룸 · 30평</span></div></a>
+    <a class="card" data-k="b" href="project.html"><div class="card-img"><span class="ph2"></span></div><div class="cap"><b>클리닉 숨</b><span>클리닉 · 35평</span></div></a>
+  </div>
+  <div class="more-btn" data-first="8" data-step="4"><button type="button">더 보기</button></div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-in">
+    <div class="footer-a"><span class="logo-slot">온결</span><p>주식회사 온결(샘플) · 대표 김온결<br>서울특별시 성동구 샘플로 12, 3층</p></div>
+    <div class="footer-b"><a href="#">02-1234-5678</a><a href="#">hello@ongyeol.example</a></div>
+    <div class="footer-b"><a href="work.html">작업</a><a href="about.html">소개</a><a href="process.html">진행과정</a></div>
+    <div class="footer-b"><a href="#">Instagram</a><a href="#">네이버 블로그</a><a href="#">유튜브</a></div>
+  </div>
+</footer>
+<script src="menu.js"></script>
+<script src="subpage.js"></script>
+</body>
+</html>
