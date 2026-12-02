@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>[전체 작업] — [브랜드명]</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="subpage.css">
+</head>
+<body>
+<header class="site-header is-sub">
+  <div class="header-in">
+    <a href="index.html" class="logo-slot" aria-label="[브랜드명] 홈"></a>
+    <nav class="site-nav" aria-label="주 메뉴">
+      <a href="work.html" aria-current="page">[작업]</a>
+      <a href="about.html">[소개]</a>
+      <a href="process.html">[과정]</a>
+      <a href="#" class="btn-pill-dark">[상담 버튼]</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap page">
+  <p class="eyebrow">( [라벨] )</p>
+  <h1 class="big">[목록 제목]</h1>
+
+  <!-- 거르기 줄: 위에 검정 1px 선, 왼쪽 탭(알약), 오른쪽 작은 안내 -->
+  <div class="bar">
+    <div class="tabs" role="group" aria-label="프로젝트 거르기">
+      <button type="button" data-f="all" aria-pressed="true">전체</button>
+      <button type="button" data-f="a" aria-pressed="false">[분류A]</button>
+      <button type="button" data-f="b" aria-pressed="false">[분류B]</button>
+    </div>
+    <span class="muted">[정렬 안내]</span>
+  </div>
+
+  <!-- 카드 12개. 처음 8개만 보이고 '더 보기'를 누를 때마다 4개씩 추가 (data-first / data-step 로 조절) -->
+  <div class="grid">
+    <a class="card" data-k="a" href="project.html"><div class="card-img"><span class="ph2"></span></div><div class="cap"><b>[프로젝트명 1]</b><span>[유형 · 평수]</span></div></a>
+    <a class="card" data-k="a" href="project.html"><div class="card-img"><span class="ph2"></span></div><div class="cap"><b>[프로젝트명 2]</b><span>[유형 · 평수]</span></div></a>
+    <a class="card" data-k="a" href="project.html"><div class="card-img"><span class="ph2"></span></div><div class="cap"><b>[프로젝트명 3]</b><span>[유형 · 평수]</span></div></a>
+    <a class="card" data-k="a" href="project.html"><div class="card-img"><span class="ph2"></span></div><div class="cap"><b>[프로젝트명 4]</b><span>[유형 · 평수]</span></div></a>
+    <a class="card" data-k="a" href="project.html"><div class="card-img"><span class="ph2"></span></div><div class="cap"><b>[프로젝트명 5]</b><span>[유형 · 평수]</span></div></a>
+    <a class="card" data-k="a" href="project.html"><div class="card-img"><span class="ph2"></span></div><div class="cap"><b>[프로젝트명 6]</b><span>[유형 · 평수]</span></div></a>
+    <a class="card" data-k="b" href="project.html"><div class="card-img"><span class="ph2"></span></div><div class="cap"><b>[프로젝트명 7]</b><span>[유형 · 면적]</span></div></a>
+    <a class="card" data-k="b" href="project.html"><div class="card-img"><span class="ph2"></span></div><div class="cap"><b>[프로젝트명 8]</b><span>[유형 · 면적]</span></div></a>
+    <a class="card" data-k="b" href="project.html"><div class="card-img"><span class="ph2"></span></div><div class="cap"><b>[프로젝트명 9]</b><span>[유형 · 면적]</span></div></a>
+    <a class="card" data-k="b" href="project.html"><div class="card-img"><span class="ph2"></span></div><div class="cap"><b>[프로젝트명 10]</b><span>[유형 · 면적]</span></div></a>
+    <a class="card" data-k="b" href="project.html"><div class="card-img"><span class="ph2"></span></div><div class="cap"><b>[프로젝트명 11]</b><span>[유형 · 면적]</span></div></a>
+    <a class="card" data-k="b" href="project.html"><div class="card-img"><span class="ph2"></span></div><div class="cap"><b>[프로젝트명 12]</b><span>[유형 · 면적]</span></div></a>
+  </div>
+  <div class="more-btn" data-first="8" data-step="4"><button type="button">더 보기</button></div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-in">
+    <div class="footer-a"><span class="logo-slot"></span><p>[회사명 · 대표자]<br>[사업장 주소]</p></div>
+    <div class="footer-b"><a href="#">[전화번호]</a><a href="#">[이메일]</a></div>
+    <div class="footer-b"><a href="work.html">[작업]</a><a href="about.html">[소개]</a><a href="process.html">[과정]</a></div>
+    <div class="footer-b"><a href="#">[SNS 1]</a><a href="#">[SNS 2]</a><a href="#">[SNS 3]</a></div>
+  </div>
+</footer>
+<script src="menu.js"></script>
+<script src="subpage.js"></script>
+</body>
+</html>

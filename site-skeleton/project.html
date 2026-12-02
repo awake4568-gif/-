@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>[프로젝트명] — [브랜드명]</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="subpage.css">
+</head>
+<body>
+<header class="site-header is-sub">
+  <div class="header-in">
+    <a href="index.html" class="logo-slot" aria-label="[브랜드명] 홈"></a>
+    <nav class="site-nav" aria-label="주 메뉴">
+      <a href="work.html" aria-current="page">[작업]</a>
+      <a href="about.html">[소개]</a>
+      <a href="process.html">[과정]</a>
+      <a href="#" class="btn-pill-dark">[상담 버튼]</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap page">
+  <a class="back" href="work.html">← [전체 작업]</a>
+  <!-- 스크롤을 내리면 왼쪽 아래에 나타나는 '목록으로' 떠 있는 버튼 -->
+  <a class="pback" href="work.html" aria-label="목록으로 돌아가기">← [목록]</a>
+
+  <div class="ptitle"><h1 class="big">[프로젝트명]</h1><p class="pmeta">[유형 · 평수]</p></div>
+
+  <!-- 사진 배열: 3열. wide=한 줄 전체(3:2) / land=2칸 가로(8:5) / 기본=1칸 세로(4:5).
+       처음 7장만 보이고 '사진 더 보기'로 나머지 표시. 모바일은 2열 -->
+  <div class="gallery">
+    <figure class="wide"><span class="ph2"></span></figure>
+    <figure class="land"><span class="ph2"></span></figure>
+    <figure><span class="ph2"></span></figure>
+    <figure class="land"><span class="ph2"></span></figure>
+    <figure><span class="ph2"></span></figure>
+    <figure><span class="ph2"></span></figure>
+    <figure class="land"><span class="ph2"></span></figure>
+    <figure class="land"><span class="ph2"></span></figure>
+    <figure><span class="ph2"></span></figure>
+  </div>
+  <div class="more-btn" data-first="7"><button type="button">사진 더 보기</button></div>
+
+  <section class="pcta" aria-label="상담 신청">
+    <h2>[상담 유도 문구]</h2>
+    <a class="btn" href="#">[상담 버튼]</a>
+  </section>
+
+  <div class="pnav">
+    <a class="btn ghost" href="work.html">← [목록으로]</a>
+    <a class="btn" href="project.html">[다음 · 프로젝트명 · 유형·평수] →</a>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-in">
+    <div class="footer-a"><span class="logo-slot"></span><p>[회사명 · 대표자]<br>[사업장 주소]</p></div>
+    <div class="footer-b"><a href="#">[전화번호]</a><a href="#">[이메일]</a></div>
+    <div class="footer-b"><a href="work.html">[작업]</a><a href="about.html">[소개]</a><a href="process.html">[과정]</a></div>
+    <div class="footer-b"><a href="#">[SNS 1]</a><a href="#">[SNS 2]</a><a href="#">[SNS 3]</a></div>
+  </div>
+</footer>
+<script src="menu.js"></script>
+<script src="subpage.js"></script>
+</body>
+</html>

@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>온결 스튜디오 — 오래 살수록 편안한 인테리어</title>
+<meta name="description" content="아파트·주택·카페·사무실까지, 설계와 시공을 한 팀이 맡는 인테리어 스튜디오 온결 (샘플 사이트)">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="sample.css">
+</head>
+<body>
+
+<!-- ① 히어로: 메뉴가 사진 위에 겹쳐 있고, 큰 제목 + 프로젝트 정보가 하단에 -->
+<section class="hero" id="top" aria-label="대표 프로젝트">
+  <div class="hero-track" id="track">
+    <!-- 슬라이드 4장 + 무한루프용 1번 복제 1장. 사진 넣을 때 .ph 를 <img> 로 교체 (object-fit: cover) -->
+    <a class="hero-slide" href="#"><span class="ph"></span></a>
+    <a class="hero-slide" href="#"><span class="ph"></span></a>
+    <a class="hero-slide" href="#"><span class="ph"></span></a>
+    <a class="hero-slide" href="#"><span class="ph"></span></a>
+    <a class="hero-slide" href="#"><span class="ph"></span></a>
+  </div>
+  <div class="hero-shade" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="header-in">
+      <a href="#top" class="logo-slot" aria-label="온결 스튜디오 홈">온결</a>
+      <nav class="site-nav" aria-label="주 메뉴">
+        <a href="work.html">작업</a>
+        <a href="about.html">소개</a>
+        <a href="process.html">진행과정</a>
+        <a href="#" class="btn-pill-dark">무료 상담 신청</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="hero-bottom">
+    <div class="hero-bottom-in">
+      <h1 class="hero-title up d1">오래 살수록<br>편안해지는 공간.</h1>
+      <div class="hero-caption up d3">
+        <div class="hero-count"><span id="cno">01</span><span class="total">/ 04</span></div>
+        <div class="hero-name"><a id="cl" href="#"><span id="ct">성수 리버뷰</span> →</a></div>
+        <div class="hero-meta" id="cm">아파트 · 32평</div>
+        <div class="hero-ctrl">
+          <div class="dots">
+            <button class="dot" aria-label="1번째"><span></span></button>
+            <button class="dot" aria-label="2번째"><span></span></button>
+            <button class="dot" aria-label="3번째"><span></span></button>
+            <button class="dot" aria-label="4번째"><span></span></button>
+          </div>
+          <div class="arrows">
+            <button class="arrow" id="prev" aria-label="이전">‹</button>
+            <button class="arrow" id="next" aria-label="다음">›</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<main>
+  <!-- ② 소개: 왼쪽 작은 라벨 + 오른쪽 큰 소개 문장 -->
+  <section class="about" id="about">
+    <p class="about-label rv">( 스튜디오 )</p>
+    <div class="about-body">
+      <p class="about-lead rv">온결은 아파트와 주택, 카페와 사무실까지 기획부터 시공, 입주 후 관리까지 한 팀이 맡는 인테리어 스튜디오입니다. 유행보다 생활 동선을 먼저 보고, <span class="soft">오래 써도 질리지 않는 재료를 고릅니다.</span></p>
+      <p class="about-sub rv">설계와 시공을 한 팀이 맡아, 도면과 현장이 어긋나지 않습니다.</p>
+      <a class="link-underline" href="about.html">온결 이야기 →</a>
+    </div>
+  </section>
+
+  <!-- ③ 대표 작업: 큰 제목 + 4열 카드(모바일 2열) -->
+  <section class="work" id="work">
+    <div class="work-head rv">
+      <h2 class="work-title">대표<br>작업</h2>
+      <a class="work-more" href="work.html">전체 작업 보기 →</a>
+    </div>
+    <div class="work-grid">
+      <!-- 카드 4개. 필요하면 같은 구조를 복사해 추가 -->
+      <a class="card rv" href="project.html"><div class="card-img"><span class="ph"></span></div><div class="card-cap"><b>01 — 성수 리버뷰</b><span>아파트 · 32평</span></div></a>
+      <a class="card rv" href="project.html"><div class="card-img"><span class="ph"></span></div><div class="card-cap"><b>02 — 판교 숲마을</b><span>아파트 · 28평</span></div></a>
+      <a class="card rv" href="project.html"><div class="card-img"><span class="ph"></span></div><div class="card-cap"><b>03 — 마포 한강맨션</b><span>아파트 · 41평</span></div></a>
+      <a class="card rv" href="project.html"><div class="card-img"><span class="ph"></span></div><div class="card-cap"><b>04 — 연희동 단독주택</b><span>주택 · 36평</span></div></a>
+    </div>
+  </section>
+
+  <!-- ④ 상담 유도 띠: 어두운 배경 + 흐린 사진 -->
+  <section class="cta" aria-label="상담 신청">
+    <div class="cta-bg" aria-hidden="true"></div>
+    <div class="cta-in">
+      <h2 class="cta-title rv">다음 집,<br>같이 그려 볼까요?</h2>
+      <div class="cta-btns rv">
+        <a class="btn-lg fill" href="#">무료 상담 신청</a>
+        <a class="btn-lg line" href="#">시공 과정 보기</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ⑤ 푸터: 4단 (회사정보 / 연락처 / 메뉴 / 외부링크) -->
+<footer class="site-footer">
+  <div class="wrap footer-in">
+    <div class="footer-a"><span class="logo-slot">온결</span><p>주식회사 온결(샘플) · 대표 김온결<br>서울특별시 성동구 샘플로 12, 3층</p></div>
+    <div class="footer-b"><a href="#">02-1234-5678</a><a href="#">hello@ongyeol.example</a></div>
+    <div class="footer-b"><a href="work.html">작업</a><a href="about.html">소개</a><a href="process.html">진행과정</a></div>
+    <div class="footer-b"><a href="#">Instagram</a><a href="#">네이버 블로그</a><a href="#">유튜브</a></div>
+  </div>
+</footer>
+
+<script src="menu.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

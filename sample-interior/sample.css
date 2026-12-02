@@ -1,0 +1,29 @@
+/* ============================================================
+   샘플 전용: 사진 대신 쓰는 '거실 풍경' 모양 + 글자 로고
+   실제 사진을 넣으면 이 파일의 사진 관련 부분은 필요 없어집니다.
+   ============================================================ */
+/* 글자 로고 */
+.logo-slot { background: none !important; min-width: 0 !important; height: auto !important; width: auto !important;
+  font-size: 24px; font-weight: 700; letter-spacing: -.04em; color: var(--c-text); line-height: 1; display: inline-block; }
+.footer-a .logo-slot { font-size: 20px; color: #fff; }
+
+/* 사진 자리: 창문(밝은 사각형) + 소파(어두운 사각형) + 바닥선 + 바탕 그라데이션 */
+.ph, .ph2, .cat-ph .sl, .st-ph {
+  --a: #eadfd0; --b: #c8b39a; --wx: 68%; --sx: 24%; --sw: 40%;
+  background:
+    linear-gradient(rgba(255,255,255,.55), rgba(255,255,255,.55)) var(--wx) 16% / 22% 38% no-repeat,
+    linear-gradient(rgba(70,52,38,.24), rgba(70,52,38,.24)) var(--sx) 74% / var(--sw) 15% no-repeat,
+    linear-gradient(rgba(70,52,38,.16), rgba(70,52,38,.16)) var(--sx) 66% / calc(var(--sw) * .9) 12% no-repeat,
+    linear-gradient(transparent 70%, rgba(70,52,38,.16) 70%),
+    linear-gradient(160deg, var(--a), var(--b));
+}
+/* 색 변주 6가지 (카드·슬라이드·갤러리 순서마다 다르게) */
+.hero-slide:nth-child(6n+1) .ph, .card:nth-child(6n+1) .ph2, .card:nth-child(6n+1) .ph, .gallery figure:nth-child(6n+1) .ph2, .st-reel figure:nth-child(6n+1) .ph2, .cat-ph .sl:nth-child(6n+1), .cat-card:nth-child(6n+1) .ph2, .st-ppl .ph2 { --a:#eadfd0; --b:#c8b39a; --wx:68%; --sx:24%; }
+.hero-slide:nth-child(6n+2) .ph, .card:nth-child(6n+2) .ph2, .card:nth-child(6n+2) .ph, .gallery figure:nth-child(6n+2) .ph2, .st-reel figure:nth-child(6n+2) .ph2, .cat-ph .sl:nth-child(6n+2), .cat-card:nth-child(6n+2) .ph2 { --a:#dfe0d8; --b:#a9ab9c; --wx:12%; --sx:50%; }
+.hero-slide:nth-child(6n+3) .ph, .card:nth-child(6n+3) .ph2, .card:nth-child(6n+3) .ph, .gallery figure:nth-child(6n+3) .ph2, .st-reel figure:nth-child(6n+3) .ph2, .cat-ph .sl:nth-child(6n+3), .cat-card:nth-child(6n+3) .ph2 { --a:#f2ebe0; --b:#d9ccb8; --wx:40%; --sx:12%; }
+.hero-slide:nth-child(6n+4) .ph, .card:nth-child(6n+4) .ph2, .card:nth-child(6n+4) .ph, .gallery figure:nth-child(6n+4) .ph2, .st-reel figure:nth-child(6n+4) .ph2, .cat-ph .sl:nth-child(6n+4), .cat-card:nth-child(6n+4) .ph2 { --a:#d8cdc1; --b:#8f8070; --wx:70%; --sx:40%; }
+.hero-slide:nth-child(6n+5) .ph, .card:nth-child(6n+5) .ph2, .card:nth-child(6n+5) .ph, .gallery figure:nth-child(6n+5) .ph2, .st-reel figure:nth-child(6n+5) .ph2, .cat-ph .sl:nth-child(6n+5), .cat-card:nth-child(6n+5) .ph2 { --a:#e6ddcf; --b:#b7a58a; --wx:20%; --sx:56%; }
+.hero-slide:nth-child(6n) .ph, .card:nth-child(6n) .ph2, .card:nth-child(6n) .ph, .gallery figure:nth-child(6n) .ph2, .st-reel figure:nth-child(6n) .ph2, .cat-ph .sl:nth-child(6n), .cat-card:nth-child(6n) .ph2 { --a:#dad5ca; --b:#9d907d; --wx:55%; --sx:8%; }
+.st-dozo .st-ph { --a:#4a413a; --b:#2a2522; }
+.cat-ph .sl { background-color: transparent; }
+.cta-bg { background: linear-gradient(160deg, #6b5a4b, #3a2f27); }
