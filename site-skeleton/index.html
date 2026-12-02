@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>[브랜드명] — [한 줄 설명]</title>
+<meta name="description" content="[검색 결과에 보일 설명 한 문장]">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ① 히어로: 메뉴가 사진 위에 겹쳐 있고, 큰 제목 + 프로젝트 정보가 하단에 -->
+<section class="hero" id="top" aria-label="대표 프로젝트">
+  <div class="hero-track" id="track">
+    <!-- 슬라이드 4장 + 무한루프용 1번 복제 1장. 사진 넣을 때 .ph 를 <img> 로 교체 (object-fit: cover) -->
+    <a class="hero-slide" href="#"><span class="ph"></span></a>
+    <a class="hero-slide" href="#"><span class="ph"></span></a>
+    <a class="hero-slide" href="#"><span class="ph"></span></a>
+    <a class="hero-slide" href="#"><span class="ph"></span></a>
+    <a class="hero-slide" href="#"><span class="ph"></span></a>
+  </div>
+  <div class="hero-shade" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="header-in">
+      <a href="#top" class="logo-slot" aria-label="[브랜드명] 홈"></a>
+      <nav class="site-nav" aria-label="주 메뉴">
+        <a href="#">[메뉴1]</a>
+        <a href="#">[메뉴2]</a>
+        <a href="#">[메뉴3]</a>
+        <a href="#" class="btn-pill-dark">[상담 버튼]</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="hero-bottom">
+    <div class="hero-bottom-in">
+      <h1 class="hero-title up d1">[메인 제목 1줄째]<br>[메인 제목 2줄째]</h1>
+      <div class="hero-caption up d3">
+        <div class="hero-count"><span id="cno">01</span><span class="total">/ 04</span></div>
+        <div class="hero-name"><a id="cl" href="#"><span id="ct">[프로젝트명]</span> →</a></div>
+        <div class="hero-meta" id="cm">[유형 · 평수]</div>
+        <div class="hero-ctrl">
+          <div class="dots">
+            <button class="dot" aria-label="1번째"><span></span></button>
+            <button class="dot" aria-label="2번째"><span></span></button>
+            <button class="dot" aria-label="3번째"><span></span></button>
+            <button class="dot" aria-label="4번째"><span></span></button>
+          </div>
+          <div class="arrows">
+            <button class="arrow" id="prev" aria-label="이전">‹</button>
+            <button class="arrow" id="next" aria-label="다음">›</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<main>
+  <!-- ② 소개: 왼쪽 작은 라벨 + 오른쪽 큰 소개 문장 -->
+  <section class="about" id="about">
+    <p class="about-label rv">( [라벨] )</p>
+    <div class="about-body">
+      <p class="about-lead rv">[소개 문장 — 2~3문장.] <span class="soft">[회색으로 연하게 처리할 마지막 구절.]</span></p>
+      <p class="about-sub rv">[보조 설명 한 줄]</p>
+      <a class="link-underline" href="#">[소개 더 보기] →</a>
+    </div>
+  </section>
+
+  <!-- ③ 대표 작업: 큰 제목 + 4열 카드(모바일 2열) -->
+  <section class="work" id="work">
+    <div class="work-head rv">
+      <h2 class="work-title">[섹션<br>제목]</h2>
+      <a class="work-more" href="#">[전체 보기] →</a>
+    </div>
+    <div class="work-grid">
+      <!-- 카드 4개. 필요하면 같은 구조를 복사해 추가 -->
+      <a class="card rv" href="#"><div class="card-img"><span class="ph"></span></div><div class="card-cap"><b>01 — [프로젝트명]</b><span>[유형 · 평수]</span></div></a>
+      <a class="card rv" href="#"><div class="card-img"><span class="ph"></span></div><div class="card-cap"><b>02 — [프로젝트명]</b><span>[유형 · 평수]</span></div></a>
+      <a class="card rv" href="#"><div class="card-img"><span class="ph"></span></div><div class="card-cap"><b>03 — [프로젝트명]</b><span>[유형 · 평수]</span></div></a>
+      <a class="card rv" href="#"><div class="card-img"><span class="ph"></span></div><div class="card-cap"><b>04 — [프로젝트명]</b><span>[유형 · 평수]</span></div></a>
+    </div>
+  </section>
+
+  <!-- ④ 상담 유도 띠: 어두운 배경 + 흐린 사진 -->
+  <section class="cta" aria-label="상담 신청">
+    <div class="cta-bg" aria-hidden="true"></div>
+    <div class="cta-in">
+      <h2 class="cta-title rv">[유도 문구 1줄째]<br>[유도 문구 2줄째]</h2>
+      <div class="cta-btns rv">
+        <a class="btn-lg fill" href="#">[상담 버튼]</a>
+        <a class="btn-lg line" href="#">[보조 버튼]</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ⑤ 푸터: 4단 (회사정보 / 연락처 / 메뉴 / 외부링크) -->
+<footer class="site-footer">
+  <div class="wrap footer-in">
+    <div class="footer-a"><span class="logo-slot"></span><p>[회사명 · 대표자]<br>[사업장 주소]</p></div>
+    <div class="footer-b"><a href="#">[전화번호]</a><a href="#">[이메일]</a></div>
+    <div class="footer-b"><a href="#">[메뉴1]</a><a href="#">[메뉴2]</a><a href="#">[메뉴3]</a></div>
+    <div class="footer-b"><a href="#">[SNS 1]</a><a href="#">[SNS 2]</a><a href="#">[SNS 3]</a></div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
